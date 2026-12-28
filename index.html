@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whiteout is now Paintfall</title>
+    <meta name="description" content="The game has a new name and a new address." />
+    <link rel="canonical" href="https://keeganbrown.github.io/paintfall/" />
+    <script>
+      // Keeps the rest of the address, so that links to a level still open that level.
+      const rest = location.pathname.replace(/^\/[^/]*\/?/, '');
+      location.replace('/paintfall/' + rest + location.search + location.hash);
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://keeganbrown.github.io/paintfall/" />
+    </noscript>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 1.25rem system-ui, sans-serif; }
+      a { color: inherit; }
+    </style>
+  </head>
+  <body>
+    <p>Whiteout is now <a href="https://keeganbrown.github.io/paintfall/">Paintfall</a>.</p>
+  </body>
+</html>
